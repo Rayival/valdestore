@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-brand text-white;
+  }
+
+  :focus-visible {
+    outline: 2px solid theme("colors.brand.DEFAULT");
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .page {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+  .section {
+    @apply py-24 md:py-36;
+  }
+  .display {
+    @apply font-semibold;
+    letter-spacing: -0.035em;
+    line-height: 1.04;
+  }
+  .h-section {
+    @apply font-semibold text-ink;
+    font-size: clamp(2rem, 4.6vw, 3.5rem);
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+  }
+  .lead {
+    @apply text-mute;
+    font-size: clamp(1.0625rem, 1.6vw, 1.3125rem);
+    line-height: 1.5;
+  }
+  .btn-primary {
+    @apply inline-flex min-h-[44px] items-center justify-center rounded-full bg-brand px-6 text-[15px] font-medium text-white transition-colors hover:bg-brand-dark;
+  }
+  .btn-link {
+    @apply inline-flex min-h-[44px] items-center gap-1 text-[15px] font-medium text-brand transition-colors hover:text-brand-dark;
+  }
+}
