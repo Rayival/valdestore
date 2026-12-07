@@ -1,7 +1,7 @@
 # Valdes Store — Digital Studio Website
 
 **Tagline:** Think • Build • Impact  
-**Domain:** [https://valdesstore.com](https://valdesstore.com)
+**Domain:** [https://valdesstore.vercel.app](https://valdesstore.vercel.app)
 
 Website company profile resmi untuk **Valdes Store — Digital Studio**, dibangun menggunakan React.js (JavaScript murni) dan Tailwind CSS v3 dengan sistem dwibahasa (Indonesia & Inggris), desain korporat minimalis (*White + Blue*), serta alur konversi inquiry proyek terintegrasi.
 
